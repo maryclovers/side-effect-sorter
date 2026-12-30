@@ -1,4 +1,4 @@
-# Side effect sorter
+# Side Effect Sorting Model
 
 A drug safety team gets thousands of short notes about side effects, things like "rash" or "hypocalcemic tetany", and before anybody can count them each one has to go under the right part of the body. You could pay a big AI model to do it. I wanted to know if a small one that I train myself, on an ordinary computer, could do the same job.
 
