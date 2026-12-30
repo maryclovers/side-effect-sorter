@@ -1,0 +1,417 @@
+note,system,word pieces,fine-tuned
+abnormal liver enzymes,metabolism and blood chemistry,digestion and liver,metabolism and blood chemistry
+abnormal liver function tests,metabolism and blood chemistry,digestion and liver,metabolism and blood chemistry
+abnormal platelet aggregation,blood,blood,blood
+acute coronary syndrome,heart and circulation,heart and circulation,heart and circulation
+acute encephalopathy,brain and nerves,brain and nerves,brain and nerves
+acute hepatic failure,digestion and liver,digestion and liver,digestion and liver
+acute kidney injury,"kidneys, bladder and genitals","kidneys, bladder and genitals","kidneys, bladder and genitals"
+acute liver failure,digestion and liver,digestion and liver,digestion and liver
+acute renal failure,"kidneys, bladder and genitals","kidneys, bladder and genitals","kidneys, bladder and genitals"
+acute rhabdomyolysis,muscles and bones,muscles and bones,muscles and bones
+acute tubular necrosis,"kidneys, bladder and genitals","kidneys, bladder and genitals","kidneys, bladder and genitals"
+acute tubulointerstitial nephritis,"kidneys, bladder and genitals","kidneys, bladder and genitals","kidneys, bladder and genitals"
+adrenal insufficiency,hormones,hormones,hormones
+adrenocortical insufficiency,hormones,hormones,hormones
+aggression,brain and nerves,brain and nerves,brain and nerves
+aggressive behavior,brain and nerves,brain and nerves,brain and nerves
+agitation,brain and nerves,brain and nerves,brain and nerves
+akathisia,brain and nerves,brain and nerves,brain and nerves
+allergy,immune system and infections,immune system and infections,immune system and infections
+alopecia,"skin, hair and nails","skin, hair and nails","skin, hair and nails"
+amblyopia,eyes,eyes,eyes
+amenorrhea,"kidneys, bladder and genitals","kidneys, bladder and genitals","kidneys, bladder and genitals"
+amnesia,brain and nerves,brain and nerves,brain and nerves
+anaemia,blood,blood,blood
+anagen effluvium,"skin, hair and nails","skin, hair and nails","skin, hair and nails"
+anaphylactic reaction,immune system and infections,immune system and infections,immune system and infections
+anaphylaxis,immune system and infections,immune system and infections,immune system and infections
+anemia,blood,blood,blood
+angina pectoris,heart and circulation,"kidneys, bladder and genitals",heart and circulation
+angle closure glaucoma,eyes,eyes,eyes
+anisocoria,eyes,eyes,eyes
+antinuclear antibodies,immune system and infections,immune system and infections,immune system and infections
+antithrombin iii deficiency,blood,blood,blood
+anuria,"kidneys, bladder and genitals","kidneys, bladder and genitals","kidneys, bladder and genitals"
+anxiety,brain and nerves,brain and nerves,brain and nerves
+aphasia,brain and nerves,brain and nerves,brain and nerves
+aplasia cutis congenita,"skin, hair and nails","skin, hair and nails","skin, hair and nails"
+aplastic anaemia,blood,blood,blood
+aplastic anemia,blood,blood,blood
+apnea,breathing,breathing,breathing
+apnoea,breathing,breathing,breathing
+arrhythmia,heart and circulation,brain and nerves,heart and circulation
+arrhythmias,heart and circulation,brain and nerves,heart and circulation
+arterial hypertension,heart and circulation,heart and circulation,heart and circulation
+arterial thrombosis,blood,blood,blood
+arthritis,muscles and bones,muscles and bones,muscles and bones
+ascites,digestion and liver,digestion and liver,digestion and liver
+aseptic meningitis,immune system and infections,brain and nerves,brain and nerves
+asterixis,brain and nerves,brain and nerves,brain and nerves
+asthenozoospermia,"kidneys, bladder and genitals","kidneys, bladder and genitals","kidneys, bladder and genitals"
+ataxia,brain and nerves,brain and nerves,brain and nerves
+atrial fibrillation,heart and circulation,heart and circulation,heart and circulation
+atrial flutter,heart and circulation,heart and circulation,heart and circulation
+atrioventricular block,heart and circulation,heart and circulation,heart and circulation
+azotemia,metabolism and blood chemistry,metabolism and blood chemistry,metabolism and blood chemistry
+bilateral ptosis,eyes,eyes,eyes
+bile duct paucity,digestion and liver,digestion and liver,digestion and liver
+bipolar disorder,brain and nerves,brain and nerves,brain and nerves
+blindness,eyes,eyes,eyes
+bloody tears,eyes,eyes,eyes
+blurred vision,eyes,eyes,eyes
+boop,breathing,brain and nerves,breathing
+bradycardia,heart and circulation,heart and circulation,heart and circulation
+bronchiolitis obliterans organising pneumonia,breathing,breathing,breathing
+bronchoconstriction,breathing,breathing,breathing
+bronchospasm,breathing,breathing,breathing
+bursitis,muscles and bones,muscles and bones,muscles and bones
+calcium phosphate nephrolithiasis,"kidneys, bladder and genitals","kidneys, bladder and genitals","kidneys, bladder and genitals"
+camptocormia,muscles and bones,metabolism and blood chemistry,hormones
+cardiac arrest,heart and circulation,heart and circulation,heart and circulation
+cardiac arrhythmia,heart and circulation,heart and circulation,heart and circulation
+cardiac arrhythmias,heart and circulation,heart and circulation,heart and circulation
+cardiac failure,heart and circulation,heart and circulation,heart and circulation
+cardiac tamponade,heart and circulation,heart and circulation,heart and circulation
+cardiomyopathy,heart and circulation,heart and circulation,heart and circulation
+cataract,eyes,eyes,eyes
+cataracts,eyes,eyes,eyes
+cellulitis,muscles and bones,"kidneys, bladder and genitals",immune system and infections
+central diabetes insipidus,hormones,brain and nerves,hormones
+cerebral atrophy,brain and nerves,brain and nerves,brain and nerves
+cerebral thrombosis,blood,blood,blood
+cerebrospinal fluid eosinophilia,brain and nerves,brain and nerves,brain and nerves
+chf,heart and circulation,brain and nerves,heart and circulation
+cholelithiasis,digestion and liver,"kidneys, bladder and genitals",digestion and liver
+cholestasis,digestion and liver,metabolism and blood chemistry,digestion and liver
+cholestatic liver disease,digestion and liver,digestion and liver,digestion and liver
+cirrhosis,digestion and liver,digestion and liver,digestion and liver
+clitoral hypertrophy,"kidneys, bladder and genitals","kidneys, bladder and genitals","kidneys, bladder and genitals"
+coagulopathy,blood,blood,blood
+cognitive impairment,brain and nerves,brain and nerves,brain and nerves
+colon perforation,digestion and liver,digestion and liver,digestion and liver
+coma,brain and nerves,eyes,brain and nerves
+complete heart block,heart and circulation,heart and circulation,heart and circulation
+confusion,brain and nerves,brain and nerves,brain and nerves
+congestive heart failure,heart and circulation,heart and circulation,heart and circulation
+constipation,digestion and liver,digestion and liver,digestion and liver
+corneal deposits,eyes,eyes,eyes
+coronary artery vasospasm,heart and circulation,heart and circulation,heart and circulation
+cough,breathing,breathing,breathing
+cranial dystonia,brain and nerves,brain and nerves,brain and nerves
+cushing syndrome,hormones,brain and nerves,hormones
+cutaneous hyperpigmentation,"skin, hair and nails","skin, hair and nails","skin, hair and nails"
+cutaneous necrosis,"skin, hair and nails","skin, hair and nails","skin, hair and nails"
+cystoid macular edema,eyes,eyes,eyes
+decreased visual acuity,eyes,eyes,eyes
+deep vein thrombosis,blood,blood,blood
+delirium,brain and nerves,brain and nerves,brain and nerves
+dementia,brain and nerves,brain and nerves,brain and nerves
+demyelinating peripheral neuropathy,brain and nerves,brain and nerves,brain and nerves
+depression,brain and nerves,heart and circulation,brain and nerves
+developmental delay,brain and nerves,brain and nerves,brain and nerves
+diabetes insipidus,hormones,brain and nerves,hormones
+diaphoresis,"skin, hair and nails",muscles and bones,brain and nerves
+diarrhea,digestion and liver,digestion and liver,digestion and liver
+diarrhoea,digestion and liver,digestion and liver,digestion and liver
+diffuse alveolar damage,breathing,breathing,breathing
+dilated cardiomyopathy,heart and circulation,heart and circulation,heart and circulation
+diplopia,eyes,eyes,eyes
+disorientation,brain and nerves,brain and nerves,brain and nerves
+disseminated cryptococcosis,immune system and infections,immune system and infections,immune system and infections
+disseminated herpes zoster,immune system and infections,immune system and infections,immune system and infections
+disseminated histoplasmosis,immune system and infections,immune system and infections,immune system and infections
+disseminated intravascular coagulation,blood,blood,blood
+drowsiness,brain and nerves,brain and nerves,brain and nerves
+dry cough,breathing,breathing,breathing
+dysarthria,brain and nerves,brain and nerves,brain and nerves
+dyserythropoietic anaemia,blood,blood,blood
+dyskinesia,brain and nerves,brain and nerves,brain and nerves
+dyspnea,breathing,breathing,breathing
+dystonia,brain and nerves,brain and nerves,brain and nerves
+edema,metabolism and blood chemistry,metabolism and blood chemistry,metabolism and blood chemistry
+eeg abnormalities,brain and nerves,brain and nerves,brain and nerves
+electrolyte disorders,metabolism and blood chemistry,brain and nerves,metabolism and blood chemistry
+encephalopathy,brain and nerves,brain and nerves,brain and nerves
+endometriosis,"kidneys, bladder and genitals","kidneys, bladder and genitals","kidneys, bladder and genitals"
+enteropathy,digestion and liver,eyes,digestion and liver
+enuresis,"kidneys, bladder and genitals","kidneys, bladder and genitals","kidneys, bladder and genitals"
+eosinophilic cystitis,"kidneys, bladder and genitals",digestion and liver,"kidneys, bladder and genitals"
+eosinophilic gastroenteritis,digestion and liver,digestion and liver,digestion and liver
+eosinophilic pneumonia,breathing,breathing,breathing
+erythematous macule,"skin, hair and nails","skin, hair and nails","skin, hair and nails"
+exocrine pancreatic insufficiency,digestion and liver,digestion and liver,digestion and liver
+exogenous lipoid pneumonia,breathing,breathing,breathing
+exophthalmos,eyes,eyes,eyes
+extrapyramidal symptoms,brain and nerves,brain and nerves,brain and nerves
+falls,brain and nerves,muscles and bones,muscles and bones
+fasting hypoglycemia,metabolism and blood chemistry,metabolism and blood chemistry,metabolism and blood chemistry
+fever,metabolism and blood chemistry,metabolism and blood chemistry,metabolism and blood chemistry
+focal segmental glomerulosclerosis,"kidneys, bladder and genitals","kidneys, bladder and genitals","kidneys, bladder and genitals"
+focal seizure,brain and nerves,brain and nerves,brain and nerves
+focal seizures,brain and nerves,brain and nerves,brain and nerves
+fsgs,"kidneys, bladder and genitals",brain and nerves,"kidneys, bladder and genitals"
+fulminant hepatic failure,digestion and liver,digestion and liver,digestion and liver
+gait disturbance,brain and nerves,brain and nerves,brain and nerves
+gallstones,digestion and liver,digestion and liver,digestion and liver
+gastritis,digestion and liver,digestion and liver,digestion and liver
+gastro-oesophageal reflux,digestion and liver,digestion and liver,digestion and liver
+generalized seizures,brain and nerves,brain and nerves,brain and nerves
+glaucoma,eyes,eyes,eyes
+glomerulopathy,"kidneys, bladder and genitals","kidneys, bladder and genitals","kidneys, bladder and genitals"
+goiter,hormones,hormones,hormones
+grand mal seizures,brain and nerves,brain and nerves,brain and nerves
+hair loss,"skin, hair and nails","skin, hair and nails","skin, hair and nails"
+hallucinations,brain and nerves,brain and nerves,brain and nerves
+headache,brain and nerves,brain and nerves,brain and nerves
+headaches,brain and nerves,brain and nerves,brain and nerves
+heart block,heart and circulation,heart and circulation,heart and circulation
+heart failure,heart and circulation,heart and circulation,heart and circulation
+hemiparesis,brain and nerves,brain and nerves,brain and nerves
+hemolytic anemia,blood,blood,blood
+hemolytic uremic syndrome,"kidneys, bladder and genitals",blood,"kidneys, bladder and genitals"
+hemolytic-uremic syndrome,"kidneys, bladder and genitals",brain and nerves,"kidneys, bladder and genitals"
+hemoptysis,breathing,blood,breathing
+hepatic failure,digestion and liver,digestion and liver,digestion and liver
+hepatic necrosis,digestion and liver,digestion and liver,digestion and liver
+hepatolithiasis,digestion and liver,digestion and liver,digestion and liver
+hirsutism,"skin, hair and nails","skin, hair and nails","skin, hair and nails"
+hydrocephalus,brain and nerves,brain and nerves,brain and nerves
+hyperactivity,brain and nerves,metabolism and blood chemistry,brain and nerves
+hyperammonemia,metabolism and blood chemistry,metabolism and blood chemistry,metabolism and blood chemistry
+hypercalcemia,metabolism and blood chemistry,metabolism and blood chemistry,metabolism and blood chemistry
+hyperchloremic metabolic acidosis,metabolism and blood chemistry,metabolism and blood chemistry,metabolism and blood chemistry
+hypercortisolism,hormones,hormones,hormones
+hyperglycemia,metabolism and blood chemistry,metabolism and blood chemistry,metabolism and blood chemistry
+hyperhidrosis,"skin, hair and nails","skin, hair and nails","skin, hair and nails"
+hyperkalemia,metabolism and blood chemistry,metabolism and blood chemistry,metabolism and blood chemistry
+hyperlipidemia,metabolism and blood chemistry,metabolism and blood chemistry,metabolism and blood chemistry
+hypermagnesemia,metabolism and blood chemistry,metabolism and blood chemistry,metabolism and blood chemistry
+hyperphosphatemia,metabolism and blood chemistry,metabolism and blood chemistry,metabolism and blood chemistry
+hyperpyrexia,metabolism and blood chemistry,brain and nerves,metabolism and blood chemistry
+hypersensitivity,brain and nerves,brain and nerves,immune system and infections
+hypersensitivity pneumonitis,breathing,breathing,breathing
+hypertension,heart and circulation,heart and circulation,heart and circulation
+hyperthyroidism,hormones,hormones,hormones
+hyperuricemia,metabolism and blood chemistry,metabolism and blood chemistry,metabolism and blood chemistry
+hypoadrenalism,hormones,hormones,hormones
+hypoalbuminaemia,metabolism and blood chemistry,metabolism and blood chemistry,metabolism and blood chemistry
+hypoalbuminemia,metabolism and blood chemistry,metabolism and blood chemistry,metabolism and blood chemistry
+hypocalcaemia,metabolism and blood chemistry,metabolism and blood chemistry,metabolism and blood chemistry
+hypocalcemia,metabolism and blood chemistry,metabolism and blood chemistry,metabolism and blood chemistry
+hypocalcemic tetany,brain and nerves,brain and nerves,metabolism and blood chemistry
+hypoglycaemia,metabolism and blood chemistry,metabolism and blood chemistry,metabolism and blood chemistry
+hypoglycaemic coma,brain and nerves,metabolism and blood chemistry,brain and nerves
+hypoglycemia,metabolism and blood chemistry,metabolism and blood chemistry,metabolism and blood chemistry
+hypokalemia,metabolism and blood chemistry,metabolism and blood chemistry,metabolism and blood chemistry
+hypomagnesemia,metabolism and blood chemistry,metabolism and blood chemistry,metabolism and blood chemistry
+hypomanic,brain and nerves,brain and nerves,brain and nerves
+hyponatremia,metabolism and blood chemistry,metabolism and blood chemistry,metabolism and blood chemistry
+hypophosphatemia,metabolism and blood chemistry,metabolism and blood chemistry,metabolism and blood chemistry
+hypotension,heart and circulation,brain and nerves,heart and circulation
+hypothermia,metabolism and blood chemistry,metabolism and blood chemistry,metabolism and blood chemistry
+hypothyroidism,hormones,hormones,hormones
+hypoxemia,breathing,breathing,breathing
+ileus,digestion and liver,digestion and liver,digestion and liver
+immunodeficiency,immune system and infections,immune system and infections,immune system and infections
+impaired glucose tolerance,metabolism and blood chemistry,metabolism and blood chemistry,metabolism and blood chemistry
+inappropriate antidiuretic hormone secretion,hormones,hormones,hormones
+increased serum thyroid-stimulating hormone,hormones,hormones,hormones
+insomnia,brain and nerves,brain and nerves,brain and nerves
+inspiratory stridor,breathing,breathing,breathing
+insulin insensitivity,metabolism and blood chemistry,hormones,metabolism and blood chemistry
+interstitial lung disease,breathing,breathing,breathing
+interstitial nephritis,"kidneys, bladder and genitals","kidneys, bladder and genitals","kidneys, bladder and genitals"
+interstitial pneumonitis,breathing,breathing,breathing
+interstitial pulmonary disease,breathing,breathing,breathing
+intestinal perforation,digestion and liver,digestion and liver,digestion and liver
+intrahepatic cholestasis,digestion and liver,digestion and liver,digestion and liver
+involuntary movements,brain and nerves,brain and nerves,brain and nerves
+iron deficiency anemia,blood,metabolism and blood chemistry,blood
+irritability,brain and nerves,brain and nerves,brain and nerves
+itching,"skin, hair and nails","skin, hair and nails","skin, hair and nails"
+lactic acidosis,metabolism and blood chemistry,metabolism and blood chemistry,metabolism and blood chemistry
+left ventricular dilatation,heart and circulation,heart and circulation,heart and circulation
+left ventricular outflow tract obstruction,heart and circulation,heart and circulation,heart and circulation
+lethargy,brain and nerves,brain and nerves,brain and nerves
+leukoencephalopathy,brain and nerves,brain and nerves,brain and nerves
+lipoatrophy,muscles and bones,muscles and bones,muscles and bones
+lipoid pneumonia,breathing,breathing,breathing
+liver dysfunction,digestion and liver,digestion and liver,digestion and liver
+liver failure,digestion and liver,digestion and liver,digestion and liver
+loss of consciousness,brain and nerves,brain and nerves,brain and nerves
+low-grade fever,metabolism and blood chemistry,metabolism and blood chemistry,metabolism and blood chemistry
+macular edema,eyes,eyes,eyes
+mania,brain and nerves,brain and nerves,brain and nerves
+melanonychia,"skin, hair and nails","skin, hair and nails","skin, hair and nails"
+memory impairment,brain and nerves,brain and nerves,brain and nerves
+mental retardation,brain and nerves,brain and nerves,brain and nerves
+metabolic acidosis,metabolism and blood chemistry,metabolism and blood chemistry,metabolism and blood chemistry
+metabolic alkalosis,metabolism and blood chemistry,metabolism and blood chemistry,metabolism and blood chemistry
+methemoglobinemia,blood,blood,blood
+mi,heart and circulation,digestion and liver,heart and circulation
+migraine headaches,brain and nerves,brain and nerves,brain and nerves
+mild fever,metabolism and blood chemistry,metabolism and blood chemistry,metabolism and blood chemistry
+milia,"skin, hair and nails",brain and nerves,brain and nerves
+miliary tuberculosis,immune system and infections,immune system and infections,immune system and infections
+morphea,"skin, hair and nails",eyes,"skin, hair and nails"
+motor tics,brain and nerves,brain and nerves,brain and nerves
+movement disorder,brain and nerves,brain and nerves,brain and nerves
+muscle weakness,muscles and bones,muscles and bones,muscles and bones
+mutism,brain and nerves,brain and nerves,brain and nerves
+mydriasis,eyes,eyes,eyes
+myocardial infarction,heart and circulation,heart and circulation,heart and circulation
+myocardial necrosis,heart and circulation,heart and circulation,heart and circulation
+myoclonic jerks,brain and nerves,brain and nerves,brain and nerves
+myoclonic spasms,brain and nerves,brain and nerves,brain and nerves
+myoclonus,brain and nerves,brain and nerves,brain and nerves
+myopathy,muscles and bones,muscles and bones,muscles and bones
+myopia,eyes,eyes,eyes
+myotonia,muscles and bones,muscles and bones,muscles and bones
+nausea,digestion and liver,brain and nerves,digestion and liver
+necrotizing vasculitis,heart and circulation,heart and circulation,heart and circulation
+nephrogenic diabetes insipidus,hormones,"kidneys, bladder and genitals","kidneys, bladder and genitals"
+nephrolithiasis,"kidneys, bladder and genitals","kidneys, bladder and genitals","kidneys, bladder and genitals"
+nephropathy,"kidneys, bladder and genitals","kidneys, bladder and genitals","kidneys, bladder and genitals"
+nephrosis,"kidneys, bladder and genitals","kidneys, bladder and genitals","kidneys, bladder and genitals"
+nephrotic syndrome,"kidneys, bladder and genitals","kidneys, bladder and genitals","kidneys, bladder and genitals"
+neurogenic bladder,"kidneys, bladder and genitals","kidneys, bladder and genitals","kidneys, bladder and genitals"
+neurologic abnormalities,brain and nerves,brain and nerves,brain and nerves
+neurologic deterioration,brain and nerves,brain and nerves,brain and nerves
+nonconvulsive status epilepticus,brain and nerves,brain and nerves,brain and nerves
+ocular hypertension,eyes,heart and circulation,eyes
+oculogyric crisis,brain and nerves,eyes,brain and nerves
+oedema,metabolism and blood chemistry,metabolism and blood chemistry,metabolism and blood chemistry
+oligohidrosis,"skin, hair and nails","skin, hair and nails","skin, hair and nails"
+onycholysis,"skin, hair and nails","skin, hair and nails","skin, hair and nails"
+optic neuropathy,eyes,eyes,eyes
+orofacial dyskinesia,brain and nerves,brain and nerves,brain and nerves
+osteomalacia,muscles and bones,"skin, hair and nails",muscles and bones
+osteonecrosis,muscles and bones,muscles and bones,muscles and bones
+palmar pruritus,"skin, hair and nails","skin, hair and nails","skin, hair and nails"
+palpitations,heart and circulation,brain and nerves,heart and circulation
+pancytopenia,blood,digestion and liver,blood
+papilledema,eyes,"skin, hair and nails",eyes
+paralytic ileus,digestion and liver,brain and nerves,digestion and liver
+paraplegia,brain and nerves,brain and nerves,brain and nerves
+paresthesias,brain and nerves,brain and nerves,brain and nerves
+parkinsonism,brain and nerves,brain and nerves,brain and nerves
+paroxysmal supraventricular tachycardia,heart and circulation,heart and circulation,heart and circulation
+pericardial effusion,heart and circulation,heart and circulation,heart and circulation
+peripheral edema,metabolism and blood chemistry,eyes,metabolism and blood chemistry
+peripheral neuropathy,brain and nerves,brain and nerves,brain and nerves
+peripheral oedema,metabolism and blood chemistry,eyes,metabolism and blood chemistry
+photosensitivity,"skin, hair and nails","skin, hair and nails","skin, hair and nails"
+pigmentary changes,"skin, hair and nails",eyes,eyes
+pleurisy,breathing,breathing,breathing
+pneumocystis carinii pneumonia,immune system and infections,breathing,immune system and infections
+polycystic ovaries,"kidneys, bladder and genitals","kidneys, bladder and genitals","kidneys, bladder and genitals"
+polymorphic ventricular tachycardia,heart and circulation,heart and circulation,heart and circulation
+polyneuropathy,brain and nerves,brain and nerves,brain and nerves
+polyuria,"kidneys, bladder and genitals","kidneys, bladder and genitals","kidneys, bladder and genitals"
+poor night vision,eyes,eyes,eyes
+portal inflammation,digestion and liver,digestion and liver,digestion and liver
+posterior leukoencephalopathy,brain and nerves,brain and nerves,brain and nerves
+postprandial hyperglycemia,metabolism and blood chemistry,metabolism and blood chemistry,metabolism and blood chemistry
+priapism,"kidneys, bladder and genitals",brain and nerves,brain and nerves
+progressive ataxia,brain and nerves,brain and nerves,brain and nerves
+progressive visual loss,eyes,eyes,eyes
+prolonged qt interval,heart and circulation,heart and circulation,heart and circulation
+prolonged seizure,brain and nerves,brain and nerves,brain and nerves
+protein-losing enteropathy,digestion and liver,muscles and bones,digestion and liver
+proximal muscle weakness,muscles and bones,muscles and bones,muscles and bones
+pruritus,"skin, hair and nails","skin, hair and nails","skin, hair and nails"
+psychosis,brain and nerves,brain and nerves,brain and nerves
+ptosis,eyes,eyes,eyes
+pulmonary fibrosis,breathing,breathing,breathing
+pulmonary infiltrates,breathing,breathing,breathing
+pure red cell aplasia,blood,blood,blood
+pyrexia,metabolism and blood chemistry,brain and nerves,metabolism and blood chemistry
+raynaud phenomenon,heart and circulation,brain and nerves,heart and circulation
+raynaud's phenomenon,heart and circulation,brain and nerves,heart and circulation
+rbd,brain and nerves,brain and nerves,brain and nerves
+red cell aplasia,blood,blood,blood
+reduced visual acuity,eyes,eyes,eyes
+rem sleep behavior disorder,brain and nerves,brain and nerves,brain and nerves
+renal failure,"kidneys, bladder and genitals","kidneys, bladder and genitals","kidneys, bladder and genitals"
+renal hypophosphatemia,metabolism and blood chemistry,"kidneys, bladder and genitals","kidneys, bladder and genitals"
+renal insufficiency,"kidneys, bladder and genitals","kidneys, bladder and genitals","kidneys, bladder and genitals"
+renal papillary necrosis,"kidneys, bladder and genitals","kidneys, bladder and genitals","kidneys, bladder and genitals"
+renal tubular dysfunction,"kidneys, bladder and genitals","kidneys, bladder and genitals","kidneys, bladder and genitals"
+respiratory distress,breathing,breathing,breathing
+respiratory failure,breathing,breathing,breathing
+respiratory insufficiency,breathing,breathing,breathing
+restless legs syndrome,brain and nerves,brain and nerves,brain and nerves
+restlessness,brain and nerves,brain and nerves,brain and nerves
+retinopathy,eyes,eyes,eyes
+retrograde amnesia,brain and nerves,brain and nerves,brain and nerves
+retroperitoneal fibrosis,digestion and liver,digestion and liver,"kidneys, bladder and genitals"
+rhabdomyolysis,muscles and bones,muscles and bones,muscles and bones
+rickets,muscles and bones,muscles and bones,muscles and bones
+right bundle branch block,heart and circulation,heart and circulation,heart and circulation
+right ventricular failure,heart and circulation,heart and circulation,heart and circulation
+schistocytosis,blood,blood,blood
+schizophrenia,brain and nerves,brain and nerves,brain and nerves
+scleroderma,"skin, hair and nails","skin, hair and nails","skin, hair and nails"
+secondary hyperparathyroidism,hormones,hormones,hormones
+seizure,brain and nerves,brain and nerves,brain and nerves
+seizures,brain and nerves,brain and nerves,brain and nerves
+sensory neuropathy,brain and nerves,brain and nerves,brain and nerves
+sepsis,immune system and infections,immune system and infections,immune system and infections
+serositis,immune system and infections,immune system and infections,digestion and liver
+severe vision loss,eyes,eyes,eyes
+severe visual loss,eyes,eyes,eyes
+shock,heart and circulation,heart and circulation,heart and circulation
+shortness of breath,breathing,breathing,breathing
+sideroblastic anemia,blood,blood,blood
+sinus bradycardia,heart and circulation,heart and circulation,heart and circulation
+sinus tachycardia,heart and circulation,heart and circulation,heart and circulation
+skin necrosis,"skin, hair and nails","skin, hair and nails","skin, hair and nails"
+sle,immune system and infections,brain and nerves,immune system and infections
+somnolence,brain and nerves,brain and nerves,brain and nerves
+spinal cord lesion,brain and nerves,brain and nerves,brain and nerves
+splinter hemorrhages,"skin, hair and nails",brain and nerves,blood
+status epilepticus,brain and nerves,brain and nerves,brain and nerves
+stupor,brain and nerves,brain and nerves,brain and nerves
+stuttering,brain and nerves,brain and nerves,brain and nerves
+subglottic stenosis,breathing,heart and circulation,breathing
+subungual hyperkeratosis,"skin, hair and nails","skin, hair and nails","skin, hair and nails"
+supraventricular tachycardia,heart and circulation,heart and circulation,heart and circulation
+sweating profusely,"skin, hair and nails","skin, hair and nails","skin, hair and nails"
+synovitis,muscles and bones,muscles and bones,muscles and bones
+systemic lupus erythematosus,immune system and infections,"skin, hair and nails",immune system and infections
+tachycardia,heart and circulation,heart and circulation,heart and circulation
+tachypnea,breathing,breathing,breathing
+tardive dyskinesia,brain and nerves,brain and nerves,brain and nerves
+tetany,muscles and bones,brain and nerves,brain and nerves
+thrombocytopenia,blood,blood,blood
+thrombocytosis,blood,blood,blood
+tics,brain and nerves,brain and nerves,brain and nerves
+torsade de pointes,heart and circulation,brain and nerves,heart and circulation
+torsades de pointes,heart and circulation,brain and nerves,heart and circulation
+transient global amnesia,brain and nerves,brain and nerves,brain and nerves
+tremor,brain and nerves,brain and nerves,brain and nerves
+tremors,brain and nerves,brain and nerves,brain and nerves
+tubulointerstitial nephritis,"kidneys, bladder and genitals","kidneys, bladder and genitals","kidneys, bladder and genitals"
+unconsciousness,brain and nerves,brain and nerves,brain and nerves
+unsteady gait,brain and nerves,brain and nerves,brain and nerves
+urinary retention,"kidneys, bladder and genitals","kidneys, bladder and genitals","kidneys, bladder and genitals"
+variation in muscle fiber size,muscles and bones,muscles and bones,muscles and bones
+vasculitis,heart and circulation,heart and circulation,heart and circulation
+vasospasm,heart and circulation,brain and nerves,heart and circulation
+venous thrombosis,blood,blood,blood
+ventricular arrhythmia,heart and circulation,heart and circulation,heart and circulation
+ventricular arrhythmias,heart and circulation,heart and circulation,heart and circulation
+ventricular fibrillation,heart and circulation,heart and circulation,heart and circulation
+ventricular tachycardia,heart and circulation,heart and circulation,heart and circulation
+visceral leishmaniasis,immune system and infections,immune system and infections,immune system and infections
+vision loss,eyes,eyes,eyes
+visual field constriction,eyes,eyes,eyes
+visual field defects,eyes,eyes,eyes
+visual hallucinations,brain and nerves,brain and nerves,brain and nerves
+visual impairment,eyes,eyes,eyes
+visual loss,eyes,eyes,eyes
+vitiligo,"skin, hair and nails","skin, hair and nails","skin, hair and nails"
+vomiting,digestion and liver,digestion and liver,digestion and liver
+vortex keratopathy,eyes,eyes,eyes
+wheezing,breathing,brain and nerves,breathing

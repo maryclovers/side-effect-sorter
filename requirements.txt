@@ -1,0 +1,9 @@
+torch>=2.4
+transformers>=5
+peft>=0.17
+scikit-learn>=1.6
+pandas>=2.2
+pyarrow>=17
+numpy>=2
+matplotlib>=3.9
+pytest>=8

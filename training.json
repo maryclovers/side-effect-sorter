@@ -1,0 +1,19 @@
+{
+ "word pieces": {
+  "minutes_to_train": 0.23739573160807292,
+  "check": {
+   "accuracy": 0.9092254563394179,
+   "macro_f1": 0.8948613510791147
+  }
+ },
+ "fine-tuned": {
+  "minutes_to_train": 46.364087879657745,
+  "check": {
+   "accuracy": 0.9343857918105575,
+   "macro_f1": 0.927648770002692
+  },
+  "trained_numbers": 599052,
+  "all_numbers": 110090520,
+  "seconds_for_the_test": 3.1200757026672363
+ }
+}
