@@ -48,4 +48,4 @@ python -m pytest
 
 The big model's answers are saved in `big_model_answers.csv`, so you can mark them again without paying for anything.
 
-Built by Clovers Akitoye with AI-assisted development. The training list is the [Human Phenotype Ontology](https://hpo.jax.org), version 2026-12-09. The test notes are from the [ADE corpus](https://doi.org/10.1016/j.jbi.2012.04.008) by Gurulingappa and colleagues. The starting model is [SapBERT](https://huggingface.co/cambridgeltl/SapBERT-from-PubMedBERT-fulltext) from the Cambridge Language Technology Lab.
+Built by Clovers Akitoye. The training list is the [Human Phenotype Ontology](https://hpo.jax.org), version 2026-12-09. The test notes are from the [ADE corpus](https://doi.org/10.1016/j.jbi.2012.04.008) by Gurulingappa and colleagues. The starting model is [SapBERT](https://huggingface.co/cambridgeltl/SapBERT-from-PubMedBERT-fulltext) from the Cambridge Language Technology Lab.
